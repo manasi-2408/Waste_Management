@@ -7,9 +7,7 @@ FROM cleaned_data;
 SELECT COUNT(*) AS Total 
 FROM cleaned_data;
 
-
 -- -------------------------------------------------------------------------------------
-
 -- Which zones have the highest and lowest total waste collection?
 SELECT Zone,
        SUM(Collected_Tonnes) AS Total_Waste
