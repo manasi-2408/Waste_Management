@@ -23,7 +23,6 @@ FROM cleaned_data
 GROUP BY Zone, Waste_Type
 ORDER BY Zone, Collections DESC;
 
-
 -- Which vehicle types are most commonly used in each zone?
 SELECT Zone,
        Vehicle_Type,
